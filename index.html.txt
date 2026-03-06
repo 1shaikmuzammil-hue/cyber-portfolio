@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>S Muzammil | Cybersecurity Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<canvas id="matrix"></canvas>
+
+<header>
+
+<h1>S Muzammil</h1>
+
+<p id="typing"></p>
+
+<nav>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+Cybersecurity enthusiast focused on SOC operations,
+threat detection, incident response and defensive security.
+</p>
+
+<p>
+I completed a structured <b>50-day cybersecurity learning journey</b>
+covering malware analysis, threat intelligence,
+cloud security and security architecture.
+</p>
+
+<a class="btn" href="assets/ebook.pdf" target="_blank">
+Download Cybersecurity Ebook
+</a>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>50 Days Cybersecurity</h3>
+<p>Documented daily learning journey across 50 security topics.</p>
+</div>
+
+<div class="card">
+<h3>Threat Detection Research</h3>
+<p>Studying attacker behavior and detection engineering techniques.</p>
+</div>
+
+<div class="card">
+<h3>SOC Learning Portfolio</h3>
+<p>Exploring SIEM, log analysis and incident response workflows.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2>Cybersecurity Skills</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>SOC Monitoring</h3>
+<p>Alert triage, log investigation.</p>
+</div>
+
+<div class="card">
+<h3>Threat Detection</h3>
+<p>Behavior-based anomaly analysis.</p>
+</div>
+
+<div class="card">
+<h3>Malware Analysis</h3>
+<p>Static and dynamic techniques.</p>
+</div>
+
+<div class="card">
+<h3>Cloud Security</h3>
+<p>Identity monitoring and incident response.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<p>Email: your@email.com</p>
+<p>LinkedIn: linkedin.com/in/yourprofile</p>
+<p>GitHub: github.com/yourgithub</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 S Muzammil</p>
+
+</footer>
+
+<script src="script.js"></script>
+<script src="matrix.js"></script>
+
+</body>
+</html>
